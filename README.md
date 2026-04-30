@@ -1,5 +1,5 @@
 
-**Personal Finance Tracker & Analytics** — Aplikasi CLI keuangan pribadi yang powerful dengan tampilan terminal yang indah.
+**Personal Finance Tracker & Analytics** — Aplikasi CLI keuangan pribadi 
 
 ##  Fitur
 
@@ -33,6 +33,3 @@ python main.py
 | `analytics.py` | Chart & insight engine |
 | `utils.py` | Utility functions |
 
-## 🛠️ Tech Stack
-
-Python 3.10+ • Rich • Matplotlib • Pandas • SQLite3 • Questionary
